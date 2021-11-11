@@ -1,0 +1,2 @@
+[Kata Kunci ](https://www.katakunci.id/) 
+[Kata Kunci ](https://www.katakunci.id ) Adalah Platform Website opitimasi yang memberikan kata Kunci Iklan, [Lifestyle ](https://www.katakunci.id/search/label/Lifestyle), [Sosial](https://www.katakunci.id/search/label/Sosial), Hiburan, [Edukasi ](https://www.katakunci.id/search/label/Edukasi), Sosial, Teknologi, Kesehatan, dan [Tips](https://www.katakunci.id/search/label/Tips)
